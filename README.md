@@ -4,7 +4,7 @@ PixelReplay is a 16 by 16 pixel art editor built with plain HTML, CSS and JavaSc
 
 Live demo: https://task2-scriptwars.pages.dev
 
-![PixelReplay with a finished drawing](screenshot.png)
+![PixelReplay with a finished drawing](screenshot.heic)
 
 ## What it does
 
