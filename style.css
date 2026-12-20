@@ -293,9 +293,7 @@ body {
 .replay-card {
   color: #fff;
   border-color: transparent;
-  background:
-    radial-gradient(90% 70% at 10% 125%, #f08a5d 0%, rgba(217, 84, 30, 0.85) 30%, rgba(217, 84, 30, 0) 70%),
-    var(--ink);
+  background: var(--ink);
 }
 
 .replay-card h2 {
